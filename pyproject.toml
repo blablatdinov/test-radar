@@ -15,7 +15,7 @@ dependencies = [
     "httpx==0.29.0",
     "pytest==9.2.0",
     "django-environ==0.14.0",
-    "bcrypt==5.0.0",
+    "bcrypt==5.1.0",
     "psycopg[binary]==3.3.9",
     "whitenoise[brotli]==6.12.0",
     "django-axes==9.1.0",
